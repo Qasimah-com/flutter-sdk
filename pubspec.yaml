@@ -1,0 +1,29 @@
+name: qasimha_checkout
+description: >-
+  Qasimha checkout for Flutter apps: presents the hosted checkout in the system browser sheet,
+  reports the outcome, and renders the instalment promo with the riyal symbol.
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.0
+  flutter: '>=3.38.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.6.0
+  plugin_platform_interface: ^2.1.8
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.qasimha.qasimha_checkout
+        pluginClass: QasimhaCheckoutPlugin
+      ios:
+        pluginClass: QasimhaCheckoutPlugin
