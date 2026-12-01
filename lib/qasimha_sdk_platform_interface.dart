@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:plugin_platform_interface/plugin_platform_interface.dart';
 
-import 'qasimha_checkout_method_channel.dart';
+import 'qasimha_sdk_method_channel.dart';
 import 'src/checkout_options.dart' show Presentation;
 
 /// Receives a return URL from the native layer; returns whether it was

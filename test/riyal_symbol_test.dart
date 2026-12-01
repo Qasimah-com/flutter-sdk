@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:qasimha_checkout/qasimha_checkout.dart';
+import 'package:qasimha_sdk/qasimha_sdk.dart';
 
 void main() {
   testWidgets('symbol sits left of the digits in an RTL page', (tester) async {

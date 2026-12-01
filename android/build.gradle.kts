@@ -1,4 +1,4 @@
-group = "com.qasimha.qasimha_checkout"
+group = "com.qasimha.qasimha_sdk"
 version = "0.1.0"
 
 buildscript {
@@ -26,7 +26,7 @@ plugins {
 }
 
 android {
-    namespace = "com.qasimha.qasimha_checkout"
+    namespace = "com.qasimha.qasimha_sdk"
 
     compileSdk = 36
 

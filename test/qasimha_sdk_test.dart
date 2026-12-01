@@ -3,9 +3,9 @@ import 'dart:async';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:plugin_platform_interface/plugin_platform_interface.dart';
-import 'package:qasimha_checkout/qasimha_checkout.dart';
-import 'package:qasimha_checkout/qasimha_checkout_method_channel.dart';
-import 'package:qasimha_checkout/qasimha_checkout_platform_interface.dart';
+import 'package:qasimha_sdk/qasimha_sdk.dart';
+import 'package:qasimha_sdk/qasimha_sdk_method_channel.dart';
+import 'package:qasimha_sdk/qasimha_sdk_platform_interface.dart';
 
 class FakePlatform
     with MockPlatformInterfaceMixin

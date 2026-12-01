@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:qasimha_checkout/qasimha_checkout.dart';
-import 'package:qasimha_checkout/src/promo/svg_path.dart';
+import 'package:qasimha_sdk/qasimha_sdk.dart';
+import 'package:qasimha_sdk/src/promo/svg_path.dart';
 
 void main() {
   Matcher near(double v) => closeTo(v, 1e-6);

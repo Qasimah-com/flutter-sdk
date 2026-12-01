@@ -1,1 +1,1 @@
-rootProject.name = "qasimha_checkout"
+rootProject.name = "qasimha_sdk"

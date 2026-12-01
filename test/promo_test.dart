@@ -4,8 +4,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
-import 'package:qasimha_checkout/qasimha_checkout.dart';
-import 'package:qasimha_checkout/src/promo/plans_api.dart';
+import 'package:qasimha_sdk/qasimha_sdk.dart';
+import 'package:qasimha_sdk/src/promo/plans_api.dart';
 
 Map<String, Object?> envelope({
   Object? success = true,
