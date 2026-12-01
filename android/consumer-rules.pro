@@ -1,3 +1,3 @@
--keep class com.qasimha.qasimha_checkout.QasimhaCheckoutPlugin {
+-keep class com.qasimha.qasimha_sdk.QasimhaCheckoutPlugin {
     public static *** handleReturn(...);
 }

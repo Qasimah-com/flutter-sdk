@@ -1,4 +1,4 @@
-package com.qasimha.qasimha_checkout
+package com.qasimha.qasimha_sdk
 
 import android.app.Activity
 import android.app.Application
@@ -204,7 +204,7 @@ class QasimhaCheckoutPlugin :
     }
 
     companion object {
-        private const val CHANNEL = "qasimha_checkout"
+        private const val CHANNEL = "qasimha_sdk"
 
         @Volatile
         private var current: QasimhaCheckoutPlugin? = null

@@ -5,7 +5,7 @@ export 'src/promo/money_format.dart' show formatAmount;
 export 'src/promo/qasimha_promo.dart';
 export 'src/promo/riyal_amount.dart';
 export 'src/promo/riyal_symbol.dart';
-export 'src/qasimha_checkout.dart';
+export 'src/qasimha_sdk.dart';
 export 'src/return_url.dart'
     show
         ReturnKind,

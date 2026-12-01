@@ -1,4 +1,4 @@
-# qasimha_checkout
+# qasimha_sdk
 
 New to Qasimha? Start with [Getting started](../../docs/getting-started.md).
 
@@ -46,7 +46,7 @@ path is relative to your app, or absolute):
 
 ```yaml
 dependencies:
-  qasimha_checkout:
+  qasimha_sdk:
     path: ../integrations-repository/mobile/flutter
 ```
 
@@ -54,7 +54,7 @@ Or straight from git, so CI needs no local copy:
 
 ```yaml
 dependencies:
-  qasimha_checkout:
+  qasimha_sdk:
     git:
       url: <URL of your copy of this repository>
       path: mobile/flutter
@@ -69,7 +69,7 @@ Then run `flutter pub get`.
 Once the package is published to pub.dev:
 
 ```
-flutter pub add qasimha_checkout
+flutter pub add qasimha_sdk
 ```
 
 ## How it fits together
@@ -133,7 +133,7 @@ The smallest call that works passes only `paymentUrl` and `MerchantUrl(success:,
 example below also passes the optional `cancel`, `presentation` and `language`:
 
 ```dart
-import 'package:qasimha_checkout/qasimha_checkout.dart';
+import 'package:qasimha_sdk/qasimha_sdk.dart';
 
 final result = await QasimhaCheckout.start(
   CheckoutOptions(

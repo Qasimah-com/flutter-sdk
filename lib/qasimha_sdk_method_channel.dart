@@ -1,15 +1,15 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
-import 'qasimha_checkout_platform_interface.dart';
+import 'qasimha_sdk_platform_interface.dart';
 
-/// [QasimhaCheckoutPlatform] over the `qasimha_checkout` method channel.
+/// [QasimhaCheckoutPlatform] over the `qasimha_sdk` method channel.
 ///
 /// Dart to native: `open(map)`, `close()`. Native to Dart: `onReturn(uri)`,
 /// answered with whether a pending checkout consumed the URI.
 class MethodChannelQasimhaCheckout extends QasimhaCheckoutPlatform {
   @visibleForTesting
-  final MethodChannel methodChannel = const MethodChannel('qasimha_checkout');
+  final MethodChannel methodChannel = const MethodChannel('qasimha_sdk');
 
   ReturnHandler? _handler;
   bool _listening = false;

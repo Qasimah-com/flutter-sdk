@@ -29,7 +29,7 @@ public class QasimhaCheckoutPlugin: NSObject, FlutterPlugin, FlutterSceneLifeCyc
     }
 
     public static func register(with registrar: FlutterPluginRegistrar) {
-        let channel = FlutterMethodChannel(name: "qasimha_checkout", binaryMessenger: registrar.messenger())
+        let channel = FlutterMethodChannel(name: "qasimha_sdk", binaryMessenger: registrar.messenger())
         let instance = QasimhaCheckoutPlugin(channel: channel)
         registrar.addMethodCallDelegate(instance, channel: channel)
         registrar.addApplicationDelegate(instance)

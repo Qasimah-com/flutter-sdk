@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:qasimha_checkout/qasimha_checkout.dart';
+import 'package:qasimha_sdk/qasimha_sdk.dart';
 
 void main() {
   final merchant = MerchantUrl(

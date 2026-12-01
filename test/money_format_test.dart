@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:qasimha_checkout/src/promo/money_format.dart';
+import 'package:qasimha_sdk/src/promo/money_format.dart';
 
 void main() {
   test('groups thousands and drops zero halalas', () {

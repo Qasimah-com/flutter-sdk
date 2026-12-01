@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/services.dart';
 
-import '../qasimha_checkout_platform_interface.dart';
+import '../qasimha_sdk_platform_interface.dart';
 import 'checkout_exception.dart';
 import 'checkout_options.dart';
 import 'checkout_result.dart';
@@ -46,7 +46,7 @@ class QasimhaCheckout {
       if (!pending.completer.isCompleted) {
         throw const CheckoutException(
           'unsupported_platform',
-          'qasimha_checkout runs on Android and iOS only.',
+          'qasimha_sdk runs on Android and iOS only.',
         );
       }
     } finally {

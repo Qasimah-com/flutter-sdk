@@ -1,4 +1,4 @@
-package com.qasimha.qasimha_checkout
+package com.qasimha.qasimha_sdk
 
 import android.app.Activity
 import android.os.Bundle
